@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1131">
+  <rect width="800" height="1131" fill="#fffaf2"/>
+  <rect x="32" y="32" width="736" height="1067" rx="16" fill="none" stroke="#a88647" stroke-width="3"/>
+  <path d="M160 292h480M160 840h480" stroke="#a88647" stroke-width="2"/>
+  <g text-anchor="middle" font-family="Georgia, serif" fill="#6b111a">
+    <text x="400" y="240" font-size="32">TO'Y TAKLIFNOMASI</text>
+    <text x="400" y="500" font-size="76">Aziz &amp; Madina</text>
+    <text x="400" y="590" font-size="29">6 June 2027</text>
+    <text x="400" y="936" font-size="24">Sample invitation</text>
+  </g>
+</svg>
